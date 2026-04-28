@@ -84,11 +84,41 @@ Funcionalidades:
 Resultado:
 Interfaz más profesional.
 
-## Sprint 6
-- Crear modelo Venta
-- Vista de venta
-- Descuento de stock
+## Sprint 6: Módulo de Ventas
 
-## Sprint 7
-- Login
-- Roles
+Estado: 🚧 En progreso
+
+Objetivo:
+Implementar el sistema de ventas.
+
+Funcionalidades:
+
+- Crear modelo Venta
+- Crear modelo DetalleVenta
+- Vista para realizar ventas
+- Botón de compra
+- Reducción automática de stock
+
+Resultado esperado:
+Sistema funcional de ventas.
+
+## Sprint 7: Roles de Usuario
+
+Estado: ⏳ Pendiente
+
+Objetivo:
+Gestionar diferentes tipos de usuario.
+
+Funcionalidades:
+
+- Rol Administrador
+- Rol Trabajador
+- Rol Cliente
+- Restricción de accesos
+
+Resultado esperado:
+Control completo del sistema según usuario.
+
+
+
+
