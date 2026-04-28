@@ -71,4 +71,4 @@ Pendiente:
 - Mari
 - Aaron 
 - Daniel Rodriguez
-- Fernando
+- Fernando Herrera
