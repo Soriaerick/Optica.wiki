@@ -2,6 +2,30 @@
 
 *Definen **qué** debe hacer el sistema. Acciones directas que los usuarios pueden realizar.*
 
+---
+## Métricas Reales del Proyecto (al Sprint 9)
+
+### Velocidad del Equipo
+| Sprint | Tareas planificadas | Tareas completadas | Eficiencia |
+|--------|--------------------|--------------------|-------------|
+| Sprint 1 | 5 checklist items | 4 | 80% |
+| Sprint 2 | 4 checklist items | 4 | 100% |
+| Sprint 7 | 3 tareas | 3 | 100% |
+| Sprint 8 | 4 tareas | 4 | 100% |
+| Sprint 9 | 4 tareas | 4 | 100% |
+| Sprint Tests | 6 tareas | En curso | - |
+
+### Deuda Técnica Identificada y Resuelta
+| Tipo | Cantidad | Sprint resuelto |
+|------|----------|-----------------|
+| Archivos HTML duplicados | 200+ | Sprint Tests |
+| settings.py duplicados | Sí | Sprint 3 |
+| Estilos inline | Sí | Sprint 5 |
+| Sin validaciones en formularios | N/A | Sprint 6 |
+
+### Cobertura de Requisitos por Sprint
+---
+
 ### Módulo 1: Navegación y Catálogo
 
 | Código | Descripción |
