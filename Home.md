@@ -29,6 +29,25 @@ Se utilizó metodología ágil con **7 sprints**, gestionados en un tablero Kanb
 ---
 
 ## 🚀 Sprints
+---
+
+# Índice de Sprints - Óptica Márquez
+
+| Sprint | Nombre | Fechas reales | Estado | Entregable clave | DevOps Fase |
+|--------|--------|---------------|--------|------------------|--------------|
+| Setup | Configuración Docker/WSL | Marzo 2026 | ✅ | Entorno estandarizado | Build |
+| Sprint 1 | Modificar Página de Inicio | Mar 12 | ✅ | Carrusel + ofertas | Code |
+| Sprint 2 | Detalles en Nuestros Productos | Mar 12 | ✅ | Catálogo mejorado | Code |
+| Sprint 3 | Corrección Básica | - | ✅ | settings.py limpio | Plan/Code |
+| Sprint 5 | Mejoras Visuales | - | ✅ | Responsive + CSS | Code/Build |
+| Sprint 6 | Funcionalidad | - | ✅ | Filtros + validaciones | Code |
+| Sprint 7 | Agendar Citas | Últimos días | ✅ | Módulo de citas | Plan/Code/Test |
+| Sprint 8 | Carrito de Compras | Últimos días | ✅ | E-commerce + inventario | Code/Build/Operate |
+| Sprint 9 | Reparaciones Técnicas | Últimos días | ✅ | Cotizador + estados | Plan/Code/Monitor |
+| Sprint Tests | Estabilización + QA | - | 🟡 En curso | TC001-TC012 pasando | Plan/Code/Monitor |
+
+
+---
 
 ### ✅ Sprint 1
 
